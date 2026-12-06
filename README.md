@@ -1,5 +1,7 @@
 # termux-kimi-cli
 
+此项目已归档，请参考![install-kimi-termux](https://github.com/defaultuser233/install-kimi-termux.git)
+
 在 **Termux / Android (aarch64)** 上运行 [Kimi CLI](https://github.com/MoonshotAI/kimi-cli) 的最小方案。
 
 修复典型报错：
